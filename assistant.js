@@ -23,9 +23,9 @@
   };
 
   var MAIL = "ai.solution.services.prince@gmail.com";
-  var SOC = [["li", "https://www.linkedin.com/in/princegupta-aisolutions/"], ["fb", "https://www.facebook.com/profile.php?id=61595219802420"], ["ig", "https://www.instagram.com/ai.solution.services/"], ["yt", "https://youtube.com/@aisolutionservices"]];
-  Object.assign(U.en, { soc: "Social media", socA: "Follow and connect with AI Solution Services on these platforms:", li: "LinkedIn", fb: "Facebook", ig: "Instagram", yt: "YouTube" });
-  Object.assign(U.hi, { soc: "सोशल मीडिया", socA: "इन प्लेटफ़ॉर्म पर AI Solution Services से जुड़ें और हमें फ़ॉलो करें:", li: "लिंक्डइन", fb: "फेसबुक", ig: "इंस्टाग्राम", yt: "यूट्यूब" });
+  var SOC = [["li", "https://www.linkedin.com/company/ai-solution-services/"], ["fb", "https://www.facebook.com/profile.php?id=61595219802420"], ["ig", "https://www.instagram.com/ai.solution.services/"], ["yt", "https://youtube.com/@aisolutionservices"]];
+  Object.assign(U.en, { soc: "Social media", socA: "Follow and connect with AI Solution Services on these platforms:", li: "Company LinkedIn", fb: "Facebook", ig: "Instagram", yt: "YouTube" });
+  Object.assign(U.hi, { soc: "सोशल मीडिया", socA: "इन प्लेटफ़ॉर्म पर AI Solution Services से जुड़ें और हमें फ़ॉलो करें:", li: "कंपनी का लिंक्डइन पेज", fb: "फेसबुक", ig: "इंस्टाग्राम", yt: "यूट्यूब" });
   Object.assign(U.en, { prices: "Services and prices", contact: "Contact details", custom: "Custom project or quotation", mail: "Email me",
     customA: "For a custom or bigger project, or a quotation, please message me on WhatsApp or email me. I will understand your need and reply with the details and the price.",
     cmsg: "Hello, I want a custom project or a quotation. My need: ",

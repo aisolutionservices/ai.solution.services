@@ -54,3 +54,12 @@ FOURTH UPDATE — LINKEDIN PERSONAL PROFILE (7 December 2026)
 - Homepage structured-data sameAs entries in both languages also identify the same personal profile.
 - The tracking query parameters from the shared mobile URL are intentionally omitted; the clean canonical profile URL opens the same destination.
 - No company-page URL is used as a website social link. This update changes/validates website source destinations only; it does not edit the LinkedIn account or company page.
+
+
+FIFTH UPDATE — PERSONAL + COMPANY LINKEDIN MAPPING (7 December 2026)
+- Founder/contact links remain on Prince Gupta's personal profile: https://www.linkedin.com/in/princegupta-aisolutions/
+- The shared assistant's social-media menu now links to the A.I. Solution Services company page: https://www.linkedin.com/company/ai-solution-services/
+- Homepage structured data now identifies the company page in ProfessionalService sameAs and the personal profile in founder.sameAs, in both English and Hindi.
+- Existing footer links remain personal because their section is explicitly titled “Connect with Me”; the contact-page DM link also remains personal.
+- No reviews, testimonials, ratings, or review-page content were changed.
+- This source-only update does not edit the LinkedIn company page itself and has not been deployed to the live website.
