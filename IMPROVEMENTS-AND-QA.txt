@@ -1,0 +1,25 @@
+AI SOLUTION SERVICES — IMPROVED SOURCE PACKAGE
+
+Scope
+- Preserves the existing static-site architecture, brand assets, English and Hindi page sets, service catalogue, and existing contact/payment destinations.
+- Refines the shared design system so the improvements apply across both language versions.
+- Updates the English and Hindi home-page messaging and primary lead-generation calls to action.
+- Clarifies the existing refund-policy milestones and minor-revision examples without intentionally changing the stated payment split, refund amounts, or revision entitlement.
+
+Validation performed
+- Confirmed the archive contains 42 HTML pages and the expected shared CSS/JavaScript files and assets.
+- Parsed all 42 HTML pages with Python's HTMLParser: no parser exceptions.
+- Checked local href/src/poster references across the archive: no missing local references.
+- Ran Node.js syntax checks on script.js, assistant.js, and assistant-data.js: passed.
+- Verified the improved CSS and both language home-page changes are present.
+- Verified ZIP archive integrity.
+
+Not verified / not claimed
+- Browser rendering, visual regression, real-device responsiveness, keyboard-only navigation, and screen-reader behavior. Headless browser navigation was blocked by the execution environment.
+- Live form submissions, WhatsApp message delivery, payment processing, and external integrations.
+- Production hosting, server configuration, security headers, uptime, page speed/Core Web Vitals, and search indexing.
+- No customer reviews, certifications, client outcomes, or guarantees have been invented.
+
+Deployment
+- This is a source-code package only. It has not been uploaded to or published on aisolutionservices.in.
+- Review the changed policy wording before publishing. The website owner remains responsible for confirming that the wording matches their actual business terms and applicable law.
