@@ -119,9 +119,32 @@ function initSiteNav(){
   if(compact.addEventListener){compact.addEventListener("change",sync);}
   else if(compact.addListener){compact.addListener(sync);}
 }
+
+ 
+// Optional theme control: respects the system by default and stores only the visitor's theme choice.
+function initThemeControl(){
+  var bar=document.querySelector(".bar");
+  if(!bar||bar.querySelector(".theme-toggle")){return;}
+  var saved="";
+  try{saved=window.localStorage.getItem("ais-theme")||"";}catch(e){}
+  if(saved==="light"||saved==="dark"){document.documentElement.setAttribute("data-theme",saved);}
+  var button=document.createElement("button");
+  button.type="button";button.className="theme-toggle";button.style.cssText="min-height:40px;padding:7px 11px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;cursor:pointer";
+  function isDark(){var explicit=document.documentElement.getAttribute("data-theme");return explicit?explicit==="dark":!!(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);}
+  function label(){var dark=isDark();button.textContent=dark?"☀ Light":"☾ Dark";button.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");button.setAttribute("aria-pressed",dark?"true":"false");}
+  button.addEventListener("click",function(){var dark=isDark();var next=dark?"light":"dark";document.documentElement.setAttribute("data-theme",next);try{window.localStorage.setItem("ais-theme",next);}catch(e){}label();});
+  var lang=bar.querySelector(".lang");bar.insertBefore(button,lang||null);label();
+}
+function initMobileNavLinks(){
+  var menu=document.querySelector("details.site-nav");if(!menu){return;}
+  menu.querySelectorAll("nav a").forEach(function(link){link.addEventListener("click",function(){if(window.matchMedia&&window.matchMedia("(max-width: 640px)").matches){menu.removeAttribute("open");}});});
+}
+
 // Runs on every page: set up navigation, media controls and forms.
 document.addEventListener("DOMContentLoaded",function(){
   initSiteNav();
+  initThemeControl();
+  initMobileNavLinks();
   var vids=document.querySelectorAll("video,audio");
   vids.forEach(function(v){v.addEventListener("play",function(){vids.forEach(function(o){if(o!==v){o.pause();}});});});
   rvInit();
