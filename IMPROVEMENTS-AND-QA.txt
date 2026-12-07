@@ -23,3 +23,14 @@ Not verified / not claimed
 Deployment
 - This is a source-code package only. It has not been uploaded to or published on aisolutionservices.in.
 - Review the changed policy wording before publishing. The website owner remains responsible for confirming that the wording matches their actual business terms and applicable law.
+
+
+SECOND AUDIT UPDATE (7 December 2026)
+Applied to English and Hindi source pages:
+- Homepage now explains that the 1-2 free watermarked preview drafts use sample/dummy information, while actual customer details are used only after approval, scope confirmation and 50% advance.
+- Website design deliverables now have an Included / Not included comparison (up to 5 pages, HTML/CSS files, WhatsApp/email buttons; excludes domain, hosting/deployment and backend contact form).
+- Added a package eligibility checker using the existing Starter/Growth/Pro grouping and existing 10% rule; no package prices or group membership were changed.
+- Email set wording now states that all 5 complete drafts are delivered and the customer chooses which one to send.
+- Portfolio now lists additional industry sample directions, clearly labelled as future sample concepts rather than completed client work. Added a transparent case-study framework without inventing results.
+- Added Hindi typography/readability refinements. Visual browser verification remains outstanding.
+Not performed: customer reviews/testimonials priority intentionally skipped as requested. The LinkedIn company/profile listing is external to this website source and cannot be edited from this ZIP; update its old website URL manually in LinkedIn settings.

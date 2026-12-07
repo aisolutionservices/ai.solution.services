@@ -1241,3 +1241,8 @@ input, select, textarea { accent-color: var(--head); }
 }
 
 
+
+/* Hindi readability refinement: consistent line rhythm and safe wrapping. */
+html[lang="hi"], html[lang="hi"] body { line-height: 1.72; }
+html[lang="hi"] p, html[lang="hi"] li, html[lang="hi"] .card, html[lang="hi"] .hook, html[lang="hi"] .note { overflow-wrap: anywhere; word-break: normal; }
+html[lang="hi"] .card p, html[lang="hi"] .card li { line-height: 1.75; }
