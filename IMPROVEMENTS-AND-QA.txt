@@ -34,3 +34,23 @@ Applied to English and Hindi source pages:
 - Portfolio now lists additional industry sample directions, clearly labelled as future sample concepts rather than completed client work. Added a transparent case-study framework without inventing results.
 - Added Hindi typography/readability refinements. Visual browser verification remains outstanding.
 Not performed: customer reviews/testimonials priority intentionally skipped as requested. The LinkedIn company/profile listing is external to this website source and cannot be edited from this ZIP; update its old website URL manually in LinkedIn settings.
+
+
+THIRD AUDIT UPDATE (7 December 2026)
+Applied to English and Hindi source pages:
+- Homepage now has a direct service-specific supporting line under the existing brand headline.
+- Homepage prominently explains website design scope: up to 5 pages and HTML/CSS files; domain, hosting, deployment/live publishing, backend contact form and ongoing maintenance are excluded unless separately agreed.
+- Homepage separately contrasts the free sample/dummy-information watermarked preview with the customer-specific draft created after scope approval and 50% advance.
+- Portfolio sample-concept roadmap now explicitly covers restaurants/cafés, local retail, real estate, coaching, personal brands, clinics and professional services. These remain clearly labelled as sample directions, not completed client work. No client projects, reviews, ratings or outcomes were invented.
+- Compared primary navigation href sequences across every English and Hindi page: consistent. Existing active-page states remain page-specific by design.
+Not performed: reviews/testimonials priority intentionally skipped per owner instruction. Genuine client diversity can only be added after real projects are completed and permission is available. LinkedIn company-page website URL must be updated manually by the owner; it is outside this static website source package.
+Validation completed for this update: all 42 HTML pages parsed; local href/src/poster references passed; script.js, assistant.js and assistant-data.js passed Node syntax checks; fresh-audit regression checks passed; primary navigation destinations match across all English and Hindi pages. ZIP integrity passed after packaging. Browser rendering, mobile-device behavior, form submission, WhatsApp delivery, payments, speed and production security remain unverified.
+Deployment: source package only; no live-site changes have been published.
+
+
+FOURTH UPDATE — LINKEDIN PERSONAL PROFILE (7 December 2026)
+- Confirmed all 44 LinkedIn anchor links across 40 HTML pages point to the owner's personal profile: https://www.linkedin.com/in/princegupta-aisolutions/
+- Confirmed the shared assistant social-link configuration uses the same personal profile URL.
+- Homepage structured-data sameAs entries in both languages also identify the same personal profile.
+- The tracking query parameters from the shared mobile URL are intentionally omitted; the clean canonical profile URL opens the same destination.
+- No company-page URL is used as a website social link. This update changes/validates website source destinations only; it does not edit the LinkedIn account or company page.

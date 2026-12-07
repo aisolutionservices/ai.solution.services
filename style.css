@@ -1246,3 +1246,9 @@ input, select, textarea { accent-color: var(--head); }
 html[lang="hi"], html[lang="hi"] body { line-height: 1.72; }
 html[lang="hi"] p, html[lang="hi"] li, html[lang="hi"] .card, html[lang="hi"] .hook, html[lang="hi"] .note { overflow-wrap: anywhere; word-break: normal; }
 html[lang="hi"] .card p, html[lang="hi"] .card li { line-height: 1.75; }
+
+/* Fresh-audit homepage clarity blocks */
+.service-promise { margin-top: 12px; font-size: 1.08rem; }
+.audit-clarity { margin: 20px 0 28px; }
+.audit-clarity .card { align-content: start; }
+.audit-clarity .card p { margin: 10px 0; }
