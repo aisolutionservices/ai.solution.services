@@ -466,7 +466,7 @@ a:focus-visible {
   object-fit: cover;
   width: 30px;
   height: 30px;
-  border-radius: 7px;
+  border-radius: 50%;
   vertical-align: middle;
   margin-right: 8px;
 }
@@ -577,7 +577,7 @@ details p {
 .logo.big {
   width: 72px;
   height: 72px;
-  border-radius: 16px;
+  border-radius: 50%;
 }
 .b3 {
   background: var(--head);
