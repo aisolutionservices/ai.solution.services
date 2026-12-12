@@ -3,7 +3,7 @@
    Custom projects and quotations go to WhatsApp or email, so no API or server is needed.
    Reads its text from window.AIS_DATA (assistant-data.js). English + Hindi. */
 (function () {
-  var NUM = "919760695417";
+  var NUM = "aisolutionservices";
   var BASE = window.AIS_BASE || "";
   var U = {
     en: { name: "Service Guide", open: "Open service guide", close: "Close", loading: "Loading service information…",

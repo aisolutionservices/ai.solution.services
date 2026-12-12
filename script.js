@@ -45,7 +45,7 @@ function startInit(){
       window.location.href="mailto:ai.solution.services.prince@gmail.com?subject="+encodeURIComponent(T.subject)+"&body="+encodeURIComponent(msg);
     }else{
       err.textContent=T.okWa;
-      window.open("https://wa.me/919760695417?text="+encodeURIComponent(msg),"_blank","noopener");
+      window.open("https://wa.me/aisolutionservices?text="+encodeURIComponent(msg),"_blank","noopener");
     }
   });
 }

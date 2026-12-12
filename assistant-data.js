@@ -850,7 +850,7 @@ window.AIS_DATA = {
           ],
           [
             "p",
-            "Message me on WhatsApp (9760695417) with your requirement. We confirm the service, the price and the details there. Your order is confirmed when I receive your 50% advance."
+            "Message me on WhatsApp (@aisolutionservices) with your requirement. We confirm the service, the price and the details there. Your order is confirmed when I receive your 50% advance."
           ],
           [
             "h2",
@@ -1886,7 +1886,7 @@ window.AIS_DATA = {
           ],
           [
             "p",
-            "अपनी ज़रूरत के साथ मुझे व्हाट्सऐप (9760695417) पर संदेश भेजें। सेवा, कीमत और जानकारी वहीं तय होती है। आपका ऑर्डर तब कन्फर्म माना जाता है जब मुझे आपका 50% एडवांस मिल जाता है।"
+            "अपनी ज़रूरत के साथ मुझे व्हाट्सऐप (@aisolutionservices) पर संदेश भेजें। सेवा, कीमत और जानकारी वहीं तय होती है। आपका ऑर्डर तब कन्फर्म माना जाता है जब मुझे आपका 50% एडवांस मिल जाता है।"
           ],
           [
             "h2",
