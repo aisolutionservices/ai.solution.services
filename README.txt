@@ -3,6 +3,7 @@ Prince Gupta, Agra, India
 
 FOLDER STRUCTURE
 index.html          Language page (English or Hindi)
+contact.html        Contact details page (English + Hindi)
 404.html            Page shown when a page is not found (English + Hindi)
 style.css           All design and colours
 script.js           Small script (highlights current menu, plays one video or audio at a time, review form and approved reviews)

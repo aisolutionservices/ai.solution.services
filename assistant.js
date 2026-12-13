@@ -3,7 +3,7 @@
    Custom projects and quotations go to WhatsApp or email, so no API or server is needed.
    Reads its text from window.AIS_DATA (assistant-data.js). English + Hindi. */
 (function () {
-  var NUM = "aisolutionservices";
+  var NUM = "919760695417";
   var BASE = window.AIS_BASE || "";
   var U = {
     en: { name: "Service Guide", open: "Open service guide", close: "Close", loading: "Loading service information…",
@@ -31,13 +31,13 @@
     cmsg: "Hello, I want a custom project or a quotation. My need: ",
     csub: "Custom project or quotation: AI Solution Services",
     cbody: "Hello Prince,\n\nI want to discuss a custom project or a quotation.\n\nName:\nWhat I need (short description):\nDeadline (if any):\nMy WhatsApp number:\n\nThank you.",
-    cl: ["WhatsApp: " + NUM.slice(2) + ". You can message me 24 hours a day, 7 days a week.", "Email: " + MAIL, "Call timings: 8 am to 10 am and 9 pm to 11 pm.", "Location: Agra, Uttar Pradesh, India."] });
+    cl: ["WhatsApp: " + NUM.slice(2) + ". You can message me 24 hours a day, 7 days a week.", "Email: " + MAIL, "Call timings: 8 am to 10 am and 9 pm to 11 pm.", "Business: AI Solution Services (Proprietor: Prince Gupta).", "Address: Kundol, Fatehabad, Agra, Uttar Pradesh – 283111, India."] });
   Object.assign(U.hi, { prices: "सेवाएं और कीमतें", contact: "संपर्क जानकारी", custom: "कस्टम प्रोजेक्ट या कोटेशन", mail: "ईमेल भेजें",
     customA: "कस्टम या बड़े प्रोजेक्ट और कोटेशन के लिए कृपया मुझे व्हाट्सऐप पर संदेश भेजें या ईमेल करें। मैं आपकी ज़रूरत समझकर विवरण और कीमत बताऊँगा।",
     cmsg: "नमस्ते, मुझे कस्टम प्रोजेक्ट या कोटेशन चाहिए। मेरी ज़रूरत: ",
     csub: "कस्टम प्रोजेक्ट या कोटेशन: AI Solution Services",
     cbody: "नमस्ते प्रिंस जी,\n\nमुझे कस्टम प्रोजेक्ट या कोटेशन के बारे में बात करनी है।\n\nनाम:\nमेरी ज़रूरत (संक्षेप में):\nकब तक चाहिए (अगर कोई समय सीमा है):\nमेरा व्हाट्सऐप नंबर:\n\nधन्यवाद।",
-    cl: ["व्हाट्सऐप: " + NUM.slice(2) + "। आप मुझे 24 घंटे, हफ़्ते के सातों दिन संदेश भेज सकते हैं।", "ईमेल: " + MAIL, "कॉल का समय: सुबह 8 से 10 बजे और रात 9 से 11 बजे।", "स्थान: आगरा, उत्तर प्रदेश, भारत।"] });
+    cl: ["व्हाट्सऐप: " + NUM.slice(2) + "। आप मुझे 24 घंटे, हफ़्ते के सातों दिन संदेश भेज सकते हैं।", "ईमेल: " + MAIL, "कॉल का समय: सुबह 8 से 10 बजे और रात 9 से 11 बजे।", "व्यवसाय: AI Solution Services (प्रोपराइटर: प्रिंस गुप्ता)।", "पता: कुंडोल, फतेहाबाद, आगरा, उत्तर प्रदेश – 283111, भारत।"] });
   var ORDER = ["studios", "process", "faq", "payment", "refund", "revision", "terms", "privacy", "why"];
   var L, T, D, root, box, log, fab, dataRequest = null, dataLoading = false, keyHandlerInstalled = false;
 

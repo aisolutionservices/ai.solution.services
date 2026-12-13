@@ -1252,3 +1252,13 @@ html[lang="hi"] .card p, html[lang="hi"] .card li { line-height: 1.75; }
 .audit-clarity { margin: 20px 0 28px; }
 .audit-clarity .card { align-content: start; }
 .audit-clarity .card p { margin: 10px 0; }
+
+/* Business details (footer, home chooser and contact chooser) */
+.fbiz { margin: 26px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.fbiz p { margin: 3px 0; }
+.fbiz a { display: inline; padding: 0; min-height: 0; text-decoration: underline; }
+.udyam { font-weight: 600; }
+.biz { text-align: left; max-width: 560px; margin: 1.2rem auto 0; }
+.biz ul { padding-left: 1.1rem; }
+.biz li { margin: 6px 0; }
+.biz p { margin: 6px 0; }

@@ -63,3 +63,17 @@ FIFTH UPDATE — PERSONAL + COMPANY LINKEDIN MAPPING (7 December 2026)
 - Existing footer links remain personal because their section is explicitly titled “Connect with Me”; the contact-page DM link also remains personal.
 - No reviews, testimonials, ratings, or review-page content were changed.
 - This source-only update does not edit the LinkedIn company page itself and has not been deployed to the live website.
+
+
+SIXTH UPDATE — BUSINESS DETAILS, CONTACT PAGE (13 December 2026)
+Applied to English and Hindi source pages (owner order):
+- Restored the WhatsApp number links (wa.me) and added a clickable tel: link; the earlier username-only change was reverted.
+- Footer on all 40 en/ and hi/ pages now shows: AI Solution Services, Proprietor: Prince Gupta, address, mobile (tel: + WhatsApp), email (mailto:) and the Udyam line.
+- Udyam line (class="udyam" paragraph) must go live only after the owner confirms the Udyam update is submitted; remove those paragraphs if it is not.
+- New root contact.html (English + Hindi) fixes the 404 on /contact.html; added to sitemap.xml.
+- Contact pages (en/hi) now list business name, proprietor, full address, mobile and Udyam registration; JSON-LD address, postal code and telephone added.
+- "Not a registered company" wording in About and FAQ changed to "proprietorship, not a company" (owner is Proprietor).
+- Chat assistant contact details now include the business name and full address.
+- No GST number is shown anywhere.
+Policies: refund, revision, terms, privacy and payment pages were audited; they already state previews, revisions, delivery time, watermark removal, cancellation, ownership and data/payment handling. Not yet stated: whether raw prompts or working files are handed over (owner decision needed).
+Not performed: no deployment; no live-site check; browser testing was limited to mobile screenshots of the new sections.
