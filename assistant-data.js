@@ -858,7 +858,7 @@ window.AIS_DATA = {
           ],
           [
             "p",
-            "I am Prince Gupta, an independent freelancer from Agra, and you talk to me directly on WhatsApp."
+            "I am Prince Gupta, the proprietor of AI Solution Services in Agra, and you talk to me directly on WhatsApp."
           ],
           [
             "h2",
@@ -866,7 +866,7 @@ window.AIS_DATA = {
           ],
           [
             "p",
-            "AI Solution Services is run by me, Prince Gupta, as an independent freelance service. It is a proprietorship, not a company. You deal with me directly."
+            "AI Solution Services is run by me, Prince Gupta, as a Udyam-registered micro enterprise (MSME). It is a proprietorship, not a company. You deal with me directly."
           ],
           [
             "h2",
@@ -1894,7 +1894,7 @@ window.AIS_DATA = {
           ],
           [
             "p",
-            "मैं प्रिंस गुप्ता हूँ, आगरा का स्वतंत्र फ्रीलांसर, और आप सीधे मुझसे व्हाट्सऐप पर बात करते हैं।"
+            "मैं प्रिंस गुप्ता हूँ, आगरा में AI Solution Services का प्रोपराइटर, और आप सीधे मुझसे व्हाट्सऐप पर बात करते हैं।"
           ],
           [
             "h2",
@@ -1902,7 +1902,7 @@ window.AIS_DATA = {
           ],
           [
             "p",
-            "AI Solution Services मैं, प्रिंस गुप्ता, एक स्वतंत्र फ्रीलांस सेवा के रूप में चलाता हूँ। यह प्रोपराइटरशिप है, कंपनी नहीं। आप सीधे मुझसे बात करते हैं।"
+            "AI Solution Services मैं, प्रिंस गुप्ता, एक उद्यम-पंजीकृत सूक्ष्म उद्यम (MSME) के रूप में चलाता हूँ। यह प्रोपराइटरशिप है, कंपनी नहीं। आप सीधे मुझसे बात करते हैं।"
           ],
           [
             "h2",
