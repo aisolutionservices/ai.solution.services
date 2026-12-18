@@ -15,8 +15,8 @@ robots.txt          Search engine rules (allows all pages)
 sitemap.xml         List of pages for search engines
 CNAME               Custom domain for GitHub Pages
 assets/fonts/       Mukta font files (Hindi + English)
-assets/img/         8 sample posters, 6 client posters, 1 blurred client LinkedIn post, favicon, 10 video thumbnails, UPI QR code
-assets/video/       10 videos (5 demo videos, 2 videos about me, 1 explainer, 2 creative project videos)
+assets/img/         8 sample posters, favicon, 3 video thumbnails, UPI QR code
+assets/video/       3 videos (2 videos about me, 1 explainer)
 assets/audio/       3 custom AI audio samples
 en/                 English website, every section on its own page
 hi/                 Hindi website, every section on its own page
@@ -50,8 +50,8 @@ style.css           पूरा डिज़ाइन और रंग
 script.js           छोटी स्क्रिप्ट
 assistant.js        चैट असिस्टेंट
 assistant-data.js   चैट असिस्टेंट का टेक्स्ट (अंग्रेज़ी + हिन्दी)
-assets/img/         8 सैंपल पोस्टर, 6 क्लाइंट पोस्टर, 1 ब्लर किया हुआ क्लाइंट का लिंक्डइन पोस्ट, फेविकॉन, 10 वीडियो थंबनेल, यूपीआई क्यूआर कोड
-assets/video/       10 वीडियो (5 डेमो वीडियो, 2 मेरे बारे में, 1 एक्सप्लेनर, 2 क्रिएटिव प्रोजेक्ट वीडियो)
+assets/img/         8 सैंपल पोस्टर, फेविकॉन, 3 वीडियो थंबनेल, यूपीआई क्यूआर कोड
+assets/video/       3 वीडियो (2 मेरे बारे में, 1 एक्सप्लेनर)
 assets/audio/       3 कस्टम एआई ऑडियो सैंपल
 en/ और hi/          अंग्रेज़ी और हिन्दी वेबसाइट, हर सेक्शन अलग पेज पर
 

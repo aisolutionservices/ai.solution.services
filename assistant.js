@@ -23,19 +23,19 @@
   };
 
   var MAIL = "ai.solution.services.prince@gmail.com";
-  var SOC = [["li", "https://www.linkedin.com/company/ai-solution-services/"], ["fb", "https://www.facebook.com/profile.php?id=61595219802420"], ["ig", "https://www.instagram.com/ai.solution.services/"], ["yt", "https://youtube.com/@aisolutionservices"]];
-  Object.assign(U.en, { soc: "Social media", socA: "Follow and connect with AI Solution Services on these platforms:", li: "Company LinkedIn", fb: "Facebook", ig: "Instagram", yt: "YouTube" });
-  Object.assign(U.hi, { soc: "सोशल मीडिया", socA: "इन प्लेटफ़ॉर्म पर AI Solution Services से जुड़ें और हमें फ़ॉलो करें:", li: "कंपनी का लिंक्डइन पेज", fb: "फेसबुक", ig: "इंस्टाग्राम", yt: "यूट्यूब" });
+  var SOC = [["li", "https://www.linkedin.com/company/ai-solution-services/"]];
+  Object.assign(U.en, { soc: "Social media", socA: "Connect with AISS on LinkedIn. Facebook, Instagram and YouTube: coming soon.", li: "Company LinkedIn", fb: "Facebook", ig: "Instagram", yt: "YouTube" });
+  Object.assign(U.hi, { soc: "सोशल मीडिया", socA: "लिंक्डइन पर AISS से जुड़ें। फेसबुक, इंस्टाग्राम और यूट्यूब: जल्द आ रहा है।", li: "कंपनी का लिंक्डइन पेज", fb: "फेसबुक", ig: "इंस्टाग्राम", yt: "यूट्यूब" });
   Object.assign(U.en, { prices: "Services and prices", contact: "Contact details", custom: "Custom project or quotation", mail: "Email me",
     customA: "For a custom or bigger project, or a quotation, please message me on WhatsApp or email me. I will understand your need and reply with the details and the price.",
     cmsg: "Hello, I want a custom project or a quotation. My need: ",
-    csub: "Custom project or quotation: AI Solution Services",
+    csub: "Custom project or quotation: AISS",
     cbody: "Hello Prince,\n\nI want to discuss a custom project or a quotation.\n\nName:\nWhat I need (short description):\nDeadline (if any):\nMy WhatsApp number:\n\nThank you.",
     cl: ["WhatsApp: " + NUM.slice(2) + ". You can message me 24 hours a day, 7 days a week.", "Email: " + MAIL, "Call timings: 8 am to 10 am and 9 pm to 11 pm.", "Business: AI Solution Services (Proprietor: Prince Gupta).", "Address: Kundol, Fatehabad, Agra, Uttar Pradesh – 283111, India."] });
   Object.assign(U.hi, { prices: "सेवाएं और कीमतें", contact: "संपर्क जानकारी", custom: "कस्टम प्रोजेक्ट या कोटेशन", mail: "ईमेल भेजें",
     customA: "कस्टम या बड़े प्रोजेक्ट और कोटेशन के लिए कृपया मुझे व्हाट्सऐप पर संदेश भेजें या ईमेल करें। मैं आपकी ज़रूरत समझकर विवरण और कीमत बताऊँगा।",
     cmsg: "नमस्ते, मुझे कस्टम प्रोजेक्ट या कोटेशन चाहिए। मेरी ज़रूरत: ",
-    csub: "कस्टम प्रोजेक्ट या कोटेशन: AI Solution Services",
+    csub: "कस्टम प्रोजेक्ट या कोटेशन: AISS",
     cbody: "नमस्ते प्रिंस जी,\n\nमुझे कस्टम प्रोजेक्ट या कोटेशन के बारे में बात करनी है।\n\nनाम:\nमेरी ज़रूरत (संक्षेप में):\nकब तक चाहिए (अगर कोई समय सीमा है):\nमेरा व्हाट्सऐप नंबर:\n\nधन्यवाद।",
     cl: ["व्हाट्सऐप: " + NUM.slice(2) + "। आप मुझे 24 घंटे, हफ़्ते के सातों दिन संदेश भेज सकते हैं।", "ईमेल: " + MAIL, "कॉल का समय: सुबह 8 से 10 बजे और रात 9 से 11 बजे।", "व्यवसाय: AI Solution Services (प्रोपराइटर: प्रिंस गुप्ता)।", "पता: कुंडोल, फतेहाबाद, आगरा, उत्तर प्रदेश – 283111, भारत।"] });
   var ORDER = ["studios", "process", "faq", "payment", "refund", "revision", "terms", "privacy", "why"];
@@ -172,8 +172,6 @@
     var s = el("style"); s.id = "ais-css";
     s.textContent =
       ".ais{--a:#E8871E;--h:#1B2A5C;--c:#fff;--i:#1B1B2F;--l:#EBD9B8;--w:#167A3C;font:400 16px/1.5 Mukta,'Noto Sans Devanagari',system-ui,sans-serif;color:var(--i)}" +
-      "@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ais{--c:#1F2342;--i:#F3EEE2;--l:#3A3F6B;--h:#FFD08A}}" +
-      ":root[data-theme=dark] .ais{--c:#1F2342;--i:#F3EEE2;--l:#3A3F6B;--h:#FFD08A}" +
       ".ais-fab{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;border:0;background:var(--a);color:#1B1B2F;font-size:26px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:50}" +
       ".ais-box{position:fixed;left:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:min(380px,calc(100vw - 24px));height:min(560px,calc(100vh - 120px));display:none;flex-direction:column;background:var(--c);border:1px solid var(--l);border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.3);z-index:50;overflow:hidden}" +
       ".ais-box.on{display:flex}" +

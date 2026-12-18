@@ -1174,3 +1174,70 @@ details.card:hover { transform: none; }
 @media print { .band, .band:nth-of-type(even) { background: #fff; border: 0; padding: 12px 0; } .pagehead-in::before, .pagehead-in::after { display: none; } }
 @media (min-width: 900px) { .flow:has(> :nth-child(8):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .hero { outline: 1px solid rgba(255,255,255,.08); outline-offset: -1px; }
+
+/* =====================================================================
+   v4: White theme. Every page background is white; dark mode is turned
+   off so the site looks the same for everyone. Brand colours (saffron,
+   navy text, green WhatsApp button) are kept as accents.
+   ===================================================================== */
+html:root:not([data-x]), html:root[data-theme="dark"], html:root[data-theme="light"] {
+  --bg: #FFFFFF;
+  --band: #FFFFFF;
+  --card: #FFFFFF;
+  --tint: #F4F6FA;
+  --ink: #17233B;
+  --muted: #4B5870;
+  --head: #0F1D40;
+  --steel: #2C3B5A;
+  --pr: #944700;
+  --line: #DDE3EE;
+  --stub: #FBE6C4;
+  --danger: #B3261E;
+  --shadow: 0 1px 2px rgba(15,29,64,.05), 0 8px 22px -14px rgba(15,29,64,.16);
+  --shadow-hi: 0 2px 4px rgba(15,29,64,.06), 0 14px 30px -16px rgba(15,29,64,.22);
+  color-scheme: light;
+}
+body, header { background: #fff; }
+header { background: rgba(255,255,255,.96); }
+.band, .band:nth-of-type(even) { background: #fff; }
+.card, details.card { background: #fff; }
+
+/* Hero, page headers and the language chooser: white with dark text */
+.hero, .pagehead, .choose-hero { background: #fff; color: var(--ink); }
+.hero { border: 1px solid var(--line); box-shadow: var(--shadow); }
+.hero::before, .pagehead::before, .choose-hero::before {
+  background:
+    repeating-linear-gradient(0deg, rgba(15,29,64,.035) 0 1px, transparent 1px 44px),
+    repeating-linear-gradient(90deg, rgba(15,29,64,.035) 0 1px, transparent 1px 44px);
+}
+.hero::after, .pagehead::after { border-color: rgba(232,135,30,.22); }
+.hero h1, .pagehead h1, .pagehead .pt, .choose-hero h1, .choose-hero .h1hi { color: var(--head); }
+.hero p, .choose-hero p { color: var(--muted); }
+.hero p b, .hero .service-promise { color: var(--head); }
+.hero .tagline, .choose-hero .brandline { color: var(--pr); }
+.hero .b2 { border-color: var(--head); color: var(--head); }
+.hero .b2:hover { background: var(--head); color: #fff; border-color: var(--head); }
+.hero-note { border-top-color: var(--line); color: var(--muted); }
+.hero-note a, .choose-hero a:not(.btn) { color: var(--pr); }
+.choose-hero .btn.b3 + .btn.b3 { color: var(--head); border-color: var(--head); background: transparent; }
+.choose-hero .btn.b3 + .btn.b3:hover { background: var(--head); color: #fff; }
+.pagehead, .choose-hero { border-bottom: 4px solid var(--sf); }
+
+/* Footer: white with a saffron top line */
+html:root:not([data-x]) footer { background: #fff; color: var(--muted); border-top: 4px solid var(--sf); }
+footer a { color: var(--head); }
+footer a:hover, footer a:focus-visible { color: var(--pr); }
+.fh { color: var(--head); }
+.fbiz, .fcopy { border-top-color: var(--line); }
+.fcopy { color: var(--muted); }
+footer .soon { display: block; padding: 7px 0; font-size: 16px; font-weight: 600; }
+
+/* "Coming soon" labels that replace the social links */
+.soon { color: var(--muted); font-style: italic; }
+
+/* Tables: light header */
+html:root:not([data-x]) .tbl thead th, html:root:not([data-x]) .pkt thead th { background: #F1F4F9; color: var(--head); border-bottom: 2px solid var(--sf); }
+
+/* Cards and icon badges keep the navy accent but sit on white */
+.card { background: #fff; }
+html:root:not([data-x]) .ico { background: linear-gradient(145deg, #11224A, #1D3A74); }

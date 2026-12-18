@@ -310,7 +310,7 @@ window.AIS_DATA = {
           ],
           [
             "p",
-            "This is a private agreement prepared by Prince Gupta (AI Solution Services). It is not a government document."
+            "This is a private agreement prepared by Prince Gupta (AISS). It is not a government document."
           ]
         ],
         "f": "refund-policy"
@@ -484,7 +484,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "Client details are hidden in the client work shown on this website. I post client work on my social media only after the client says “yes” on WhatsApp."
+            "Client details are always hidden in any client work I show. I post client work on my social media only after the client says “yes” on WhatsApp."
           ],
           [
             "li",
@@ -496,7 +496,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "WhatsApp, email, LinkedIn, Facebook, Instagram and YouTube links open those services, which have their own privacy policies."
+            "WhatsApp, email and LinkedIn links open those services, which have their own privacy policies. Facebook, Instagram and YouTube pages are coming soon."
           ],
           [
             "li",
@@ -510,7 +510,7 @@ window.AIS_DATA = {
         "l": [
           [
             "h2",
-            "Why Choose AI Solution Services?"
+            "Why Choose AISS?"
           ],
           [
             "p",
@@ -862,7 +862,7 @@ window.AIS_DATA = {
           ],
           [
             "h2",
-            "Who runs AI Solution Services?"
+            "Who runs AISS?"
           ],
           [
             "p",
@@ -1346,7 +1346,7 @@ window.AIS_DATA = {
           ],
           [
             "p",
-            "यह प्रिंस गुप्ता (AI Solution Services) द्वारा तैयार किया गया निजी एग्रीमेंट है। यह कोई सरकारी दस्तावेज़ नहीं है।"
+            "यह प्रिंस गुप्ता (AISS) द्वारा तैयार किया गया निजी एग्रीमेंट है। यह कोई सरकारी दस्तावेज़ नहीं है।"
           ]
         ],
         "f": "refund-policy"
@@ -1520,7 +1520,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "इस वेबसाइट पर दिखाए गए क्लाइंट के काम में क्लाइंट की जानकारी छिपाई गई है। मैं क्लाइंट का काम अपने सोशल मीडिया पर तभी पोस्ट करता हूँ जब क्लाइंट व्हाट्सऐप पर “हाँ” कहता है।"
+            "मैं जो भी क्लाइंट का काम दिखाता हूँ, उसमें क्लाइंट की जानकारी हमेशा छिपाई जाती है। मैं क्लाइंट का काम अपने सोशल मीडिया पर तभी पोस्ट करता हूँ जब क्लाइंट व्हाट्सऐप पर “हाँ” कहता है।"
           ],
           [
             "li",
@@ -1532,7 +1532,7 @@ window.AIS_DATA = {
           ],
           [
             "li",
-            "व्हाट्सऐप, ईमेल, लिंक्डइन, फेसबुक, इंस्टाग्राम और यूट्यूब के लिंक उन सेवाओं को खोलते हैं, जिनकी अपनी गोपनीयता नीतियां हैं।"
+            "व्हाट्सऐप, ईमेल और लिंक्डइन के लिंक उन सेवाओं को खोलते हैं, जिनकी अपनी गोपनीयता नीतियां हैं।"
           ],
           [
             "li",
@@ -1546,7 +1546,7 @@ window.AIS_DATA = {
         "l": [
           [
             "h2",
-            "AI Solution Services को क्यों चुनें?"
+            "AISS को क्यों चुनें?"
           ],
           [
             "p",
@@ -1898,7 +1898,7 @@ window.AIS_DATA = {
           ],
           [
             "h2",
-            "AI Solution Services कौन चलाता है?"
+            "AISS कौन चलाता है?"
           ],
           [
             "p",

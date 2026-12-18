@@ -15,9 +15,9 @@ var RV_EMOJI=["\ud83d\ude1e", "\ud83d\ude15", "\ud83d\ude10", "\ud83d\ude42", "\
 // Inquiry forms ("Start Your Project" and "Contact"): build a message from the form
 // and open it in WhatsApp or the email app. Nothing is sent to or saved on the website.
 var ST_TEXT={
-  en:{hello:"Hello, I want to start a project.",name:"Name",svc:"Service",need:"Requirement",budget:"Budget",when:"Needed by",none:"Not decided",subject:"Project inquiry: AI Solution Services",
+  en:{hello:"Hello, I want to start a project.",name:"Name",svc:"Service",need:"Requirement",budget:"Budget",when:"Needed by",none:"Not decided",subject:"Project inquiry: AISS",
       eName:"Please enter your name.",eSvc:"Please choose a service.",eNeed:"Please describe what you need in a few words (at least 10 characters).",okWa:"Opening WhatsApp...",okEm:"Opening your email app..."},
-  hi:{hello:"नमस्ते, मुझे अपना प्रोजेक्ट शुरू करना है।",name:"नाम",svc:"सेवा",need:"ज़रूरत",budget:"बजट",when:"कब तक चाहिए",none:"अभी तय नहीं",subject:"प्रोजेक्ट इन्क्वायरी: AI Solution Services",
+  hi:{hello:"नमस्ते, मुझे अपना प्रोजेक्ट शुरू करना है।",name:"नाम",svc:"सेवा",need:"ज़रूरत",budget:"बजट",when:"कब तक चाहिए",none:"अभी तय नहीं",subject:"प्रोजेक्ट इन्क्वायरी: AISS",
       eName:"कृपया अपना नाम लिखें।",eSvc:"कृपया सेवा चुनें।",eNeed:"कृपया कुछ शब्दों में बताइए कि आपको क्या चाहिए (कम से कम 10 अक्षर)।",okWa:"व्हाट्सऐप खुल रहा है...",okEm:"आपका ईमेल ऐप खुल रहा है..."}
 };
 function startInit(){
